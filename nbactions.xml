@@ -8,7 +8,11 @@
                 <packaging>ejb</packaging>
             </packagings>
             <goals>
-                <goal>package</goal>
+                <goal>spring-boot:run</goal>
             </goals>
+            <properties>
+                <mainClass>com.best.prueba2.Prueba2Application</mainClass>
+            </properties>
         </action>
+        
     </actions>
