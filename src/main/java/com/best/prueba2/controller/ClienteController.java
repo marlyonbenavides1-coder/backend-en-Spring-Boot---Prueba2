@@ -9,11 +9,12 @@ import com.best.prueba2.services.ClienteService;
 import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
-
+import org.springframework.web.bind.annotation.CrossOrigin;
 /**
  *
  * @author marly
  */
+@CrossOrigin(origins = "http://localhost:5173")
 @RestController
 @RequestMapping("/clientes")
 public class ClienteController {
